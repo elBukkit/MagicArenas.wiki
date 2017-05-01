@@ -1,6 +1,8 @@
-# WGCustomFlags
+# Custom World Guard Flags
 
-The WGCustomFlags plugin is extremely useful in limiting spell casting in an arena. Some examples:
+The WGCustomFlags plugin is extremely useful in limiting spell casting in an arena. You may also use WorldGuard 6.2 and up with native custom flag support.
+
+Some examples:
 
 ```
 # Only allow certain categories of spells
