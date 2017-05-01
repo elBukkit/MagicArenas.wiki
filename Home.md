@@ -10,16 +10,20 @@ Quick example of how to set up an arena:
 
 ```
 # do this in the center of the spleef arena
-/arena create spleef
+/arena add spleef
 # do this in as many places as you want players to spawn
-# alternately, you can set up a randomized location - but I forget the command offhand :)
 /arena configure spleef add spawn
+# alternately, you can set up a randomized location
+# this will cause players to spawn in a 20x20 square centered around the spawn location:
+/arena configure spleef randomized spawn 10,0,10
 # do this in the lobby - you can set up separate "prize rooms" for the winners if you want
 /arena configure spleef lobby
 /arena configure spleef win
 /arena configure spleef lose
 /arena configure spleef exit
 ```
+
+Use `/arena describe spleef` to check the options for your arena, and see if you've missed anything.
 
 ## Signs
 
@@ -41,25 +45,10 @@ spleef
 
 The last one should be a wall sign, and requires some space - 8 blocks above and one to the right. It will build a sign and skull leaderboard showing the top-ranking players in the arena.
 
-## WGCustomFlags
+## Advanced Usage
 
-The WGCustomFlags plugin is extremely useful in limiting spell casting in an arena. Some examples:
-
-```
-# Only allow certain categories of spells
-/region flag spleef blocked-spell-categories master,engineering
-# allow all spells to bypass build checks
-/region flag spleef allowed-spells *
-```
-
-Or you can block by wand:
-
-```
-# Only allow a certain kind of wand
-/region flag spleef allowed-spells *
-/region flag spleef blocked-wands *
-/region flag spleef allowed-wands spleef
-```
+* [World Guard Flags](WorldGuardFlags)
+* [Mob Arenas](Mobs)
 
 ## Download
 
