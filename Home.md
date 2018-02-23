@@ -2,7 +2,7 @@
 
 MagicArenas is a simple yet powerful arena/dueling plugin integrated with Magic.
 
-There is currently not much documentation- I will work on that! In the meantime, if you want to try out the plugin feel free, the tab-completion should be helpful. "/area" is the main command.
+There is currently not much documentation- I will work on that! In the meantime, if you want to try out the plugin feel free, the tab-completion should be helpful. "/arena" is the main command.
 
 ## Command Usage
 
